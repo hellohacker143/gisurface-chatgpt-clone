@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>gisurface - ChatGPT Clone</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Sidebar -->
+    <div class="sidebar">
+        <div class="sidebar-header">
+            <div class="logo">gisurface</div>
+        </div>
+        
+        <button class="new-chat-btn">
+            <span class="icon">✏️</span>
+            New chat
+        </button>
+        
+        <div class="sidebar-section">
+            <button class="sidebar-item">🔍 Search chats</button>
+            <button class="sidebar-item">📚 Library</button>
+        </div>
+        
+        <div class="sidebar-section">
+            <div class="section-title">GPTs</div>
+            <button class="sidebar-item">🔮 Explore</button>
+            <button class="sidebar-item">✍️ seo content maker</button>
+        </div>
+        
+        <div class="sidebar-section">
+            <div class="section-title">Projects</div>
+            <button class="sidebar-item">📁 New project</button>
+            <button class="sidebar-item">📝 exam oriented</button>
+            <button class="sidebar-item">📄 promt on page</button>
+            <button class="sidebar-item">📋 final blog promt</button>
+        </div>
+        
+        <div class="sidebar-footer">
+            <button class="sidebar-item">👤 User Profile</button>
+        </div>
+    </div>
+    
+    <!-- Main Content -->
+    <div class="main-content">
+        <div class="chat-header">
+            <select class="model-selector">
+                <option>ChatGPT 5.1</option>
+                <option>GPT-4</option>
+                <option>GPT-3.5</option>
+            </select>
+        </div>
+        
+        <div class="chat-container" id="chatContainer">
+            <div class="welcome-message">
+                <h1>How can I help, sai charan?</h1>
+            </div>
+        </div>
+        
+        <div class="input-container">
+            <div class="input-wrapper">
+                <button class="attach-btn">+</button>
+                <input type="text" id="messageInput" placeholder="Ask anything" />
+                <button class="voice-btn">🎤</button>
+                <button class="send-btn" id="sendBtn">🎵</button>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
